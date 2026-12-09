@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/open" android:title="Otwórz" app:showAsAction="ifRoom|withText" />
+    <item android:id="@+id/share" android:title="Udostępnij" app:showAsAction="ifRoom|withText" />
+    <item android:id="@+id/save" android:title="Zapisz kopię jako…" app:showAsAction="never" />
+    <item android:id="@+id/goto_page" android:title="Przejdź do strony" app:showAsAction="never" />
+    <item android:id="@+id/zoom_in" android:title="Powiększ" app:showAsAction="never" />
+    <item android:id="@+id/zoom_out" android:title="Pomniejsz" app:showAsAction="never" />
+    <item android:id="@+id/night" android:title="Tryb nocny" app:showAsAction="never" />
+</menu>
